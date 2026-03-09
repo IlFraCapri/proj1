@@ -1,0 +1,92 @@
+.not-found {
+    background: linear-gradient(135deg, #f4e4bc 0%, #d4b08a 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Times New Roman', serif;
+    padding: 20px;
+}
+
+.not-found-content {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.9);
+    border: 3px solid #8b4513;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    max-width: 600px;
+    width: 100%;
+}
+
+.not-found h1 {
+    font-size: 4em;
+    color: #8b4513;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-weight: bold;
+}
+
+.not-found h2 {
+    font-size: 2em;
+    color: #654321;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.not-found p {
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.not-found .home-link {
+    display: inline-block;
+    background: linear-gradient(135deg, #daa520 0%, #b8860b 100%);
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-family: 'Times New Roman', serif;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.not-found .home-link:hover {
+    background: linear-gradient(135deg, #b8860b 0%, #daa520 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.not-found .scroll {
+    margin-top: 20px;
+    color: #654321;
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+[data-theme="dark"] .not-found {
+    background: linear-gradient(135deg, #2c1810 0%, #1a0f08 100%);
+}
+
+[data-theme="dark"] .not-found-content {
+    background: rgba(26, 15, 8, 0.9);
+    border-color: #daa520;
+    color: #f4e4bc;
+}
+
+[data-theme="dark"] .not-found h1,
+[data-theme="dark"] .not-found h2 {
+    color: #daa520;
+}
+
+[data-theme="dark"] .not-found p {
+    color: #e6d7c3;
+}
+
+[data-theme="dark"] .not-found .scroll {
+    color: #c4a875;
+}

@@ -1,0 +1,106 @@
+.welcomeAlert {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9ff 50%, #e8f2ff 100%) !important;
+    border: 4px solid #667eea !important;
+    border-radius: 25px !important;
+    box-shadow: 0 15px 35px rgba(102, 126, 234, 0.2) !important;
+    font-family: 'Montserrat', sans-serif;
+    color: #333 !important;
+    padding: 2.5rem !important;
+    margin: 2rem auto !important;
+    max-width: 800px;
+    position: relative;
+    backdrop-filter: blur(10px);
+}
+
+.welcomeAlert .alert-heading {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #667eea !important;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+    text-align: center;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: none;
+}
+
+.welcomeAlert .green {
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.welcomeAlert p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #555 !important;
+    margin: 1.5rem 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+.welcomeAlert hr {
+    border-color: #667eea;
+    margin: 2rem 0;
+    border-width: 2px;
+    opacity: 0.3;
+}
+
+.welcomeAlert .btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border: 2px solid #667eea !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 0.75rem 2rem;
+    transition: all 0.4s ease;
+    box-shadow: 0 6px 15px rgba(102, 126, 234, 0.3);
+    font-size: 1.1rem;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.welcomeAlert .btn:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #f093fb 100%) !important;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+    border-color: #f093fb;
+}
+
+[data-theme="dark"] .welcomeAlert {
+    background: linear-gradient(135deg, #2d1b69 0%, #11998e 50%, #38ef7d 100%) !important;
+    color: #ffffff !important;
+    border-color: #f093fb !important;
+}
+
+[data-theme="dark"] .welcomeAlert .alert-heading {
+    color: #ffffff !important;
+    background: linear-gradient(45deg, #f093fb, #f5576c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+[data-theme="dark"] .welcomeAlert p {
+    color: #e8f2ff !important;
+}
+
+[data-theme="dark"] .welcomeAlert hr {
+    border-color: #daa520;
+}
+
+[data-theme="dark"] .welcomeAlert .btn {
+    background: linear-gradient(45deg, #daa520, #b8860b, #8b4513) !important;
+    border-color: #daa520 !important;
+    color: #f4e4bc !important;
+}
+
+[data-theme="dark"] .welcomeAlert .btn:hover {
+    background: linear-gradient(45deg, #b8860b, #daa520, #ffd700) !important;
+}

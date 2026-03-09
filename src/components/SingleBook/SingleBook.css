@@ -1,0 +1,133 @@
+.BookCard {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9ff 50%, #e8f2ff 100%) !important;
+    border: 3px solid #667eea !important;
+    border-radius: 20px !important;
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.2) !important;
+    transition: all 0.3s ease;
+    font-family: 'Montserrat', sans-serif;
+    overflow: hidden;
+    position: relative;
+}
+
+.BookCard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #667eea, #764ba2, #f093fb, #f5576c);
+    border-radius: 20px 20px 0 0;
+}
+
+.BookCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(102, 126, 234, 0.3) !important;
+    border-color: #f093fb !important;
+}
+
+.book-layout {
+    display: flex;
+    height: 100%;
+}
+
+.book-image {
+    width: 120px;
+    height: 180px;
+    object-fit: cover;
+    cursor: pointer;
+    border-radius: 15px 0 0 15px;
+    transition: transform 0.3s ease;
+}
+
+.book-image:hover {
+    transform: scale(1.05);
+}
+
+.book-content {
+    flex: 1;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.book-content .CardTitle {
+    font-size: 1rem;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.book-content .fw-bold {
+    font-size: 0.9rem;
+    margin-bottom: auto;
+}
+
+.book-content .CardBtn {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border: none !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+}
+
+.book-content .CardBtn:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #f093fb 100%) !important;
+    transform: scale(1.05);
+    color: #ffffff !important;
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .book-layout {
+        flex-direction: column;
+    }
+
+    .book-image {
+        width: 100%;
+        height: 200px;
+        border-radius: 15px 15px 0 0;
+    }
+
+    .book-content {
+        padding: 0.75rem;
+    }
+
+    .book-content .CardBtn {
+        position: static;
+        align-self: flex-end;
+        margin-top: 0.5rem;
+    }
+}
+
+.BookCard.border-danger {
+    border-color: #f5576c !important;
+    box-shadow: 0 0 20px rgba(245, 87, 108, 0.5) !important;
+}
+
+[data-theme="dark"] .BookCard {
+    background: linear-gradient(135deg, #2d1b69 0%, #11998e 50%, #38ef7d 100%) !important;
+    border-color: #f093fb !important;
+}
+
+[data-theme="dark"] .BookCard .CardTitle {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .BookCard .card-text {
+    color: #e8f2ff !important;
+}
